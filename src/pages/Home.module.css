@@ -1,0 +1,612 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Asap+Condensed:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.hero {
+    position: relative;
+    min-height: clamp(540px, 72vh, 792px);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: #fff;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.page {
+    position: relative;
+    overflow: hidden;
+}
+
+.glowOne,
+.glowTwo {
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    background: radial-gradient(circle, rgba(242, 124, 58, 0.45) 0%, rgba(242, 124, 58, 0) 65%);
+    filter: blur(40px);
+    opacity: 0.8;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.glowOne {
+    top: 200px;
+    left: -140px;
+}
+
+.glowTwo {
+    top: 900px;
+    right: -160px;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.35) 40%, rgba(0, 0, 0, 0.55) 100%);
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: var(--container);
+    padding: var(--space-lg);
+}
+
+.title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.subtitle {
+    margin-top: 0.75rem;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    opacity: 0.9;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.actions {
+    margin-top: var(--space-md);
+    display: inline-flex;
+    gap: var(--space);
+}
+
+.primaryBtn {
+    background: var(--accent);
+    color: #fff;
+    border: 1px solid var(--accent);
+    padding: 0.85rem 1.5rem;
+    border-radius: 2px;
+    font-weight: 600;
+    transition: transform 0.2s ease, background 0.2s ease;
+    cursor: pointer;
+}
+
+.primaryBtn:hover {
+    background: #000;
+    transform: translateY(-2px);
+}
+
+.secondaryBtn {
+    background: transparent;
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 0.85rem 1.5rem;
+    border-radius: 2px;
+    font-weight: 600;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.secondaryBtn:hover {
+    border-color: rgba(255, 255, 255, 0.7);
+    transform: translateY(-2px);
+}
+
+.buttonVOO {
+    padding: 0.75rem 1.25rem;
+}
+
+.section {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 3rem clamp(1rem, 3vw, 2rem);
+    position: relative;
+    overflow: hidden;
+}
+
+.sectionGlow {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    background: radial-gradient(circle, rgba(242, 124, 58, 0.4) 0%, rgba(242, 124, 58, 0) 65%);
+    filter: blur(40px);
+    opacity: 0.7;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.glowA {
+    top: -120px;
+    right: -140px;
+}
+
+.glowB {
+    bottom: -140px;
+    left: -120px;
+}
+
+.glowC {
+    top: -160px;
+    left: -80px;
+}
+
+.glowD {
+    bottom: -120px;
+    right: -160px;
+}
+
+.glowE {
+    top: -120px;
+    right: 20%;
+}
+
+.contentLayer {
+    position: relative;
+    z-index: 1;
+    margin: 0 clamp(16px, 3vw, 50px);
+}
+
+/* Section Header with Fish Icon */
+.sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.fishIcon {
+    width: 30px;
+    transform: rotate(87deg);
+    height: auto;
+    opacity: 0.9;
+}
+
+/* Hero Fish Decoration */
+.heroFish {
+  position: absolute;
+  bottom: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.heroFishImage {
+  width: 65px;
+  height: auto;
+  opacity: 1;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+}
+
+.who {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(1rem, 3vw, 2rem);
+    align-items: center;
+}
+
+.badge {
+    color: #959393;
+    font-weight: 700;
+    font-size: clamp(13px, 1.2vw, 15px);
+    letter-spacing: 0.02em;
+}
+
+.whoImage {
+    width: 100%;
+    height: auto;
+    min-height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 2px;
+}
+
+.whoImageFrame,
+.whyImageFrame {
+    border: none;
+    width: 100%;
+}
+
+.whoText h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 0.75rem;
+    font-family: 'Anton', sans-serif;
+    color: var(--accent);
+}
+
+.whoText p {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    line-height: 1.7;
+    font-family: 'Asap Condensed', sans-serif;
+}
+
+.cta {
+    margin-top: clamp(20px, 3vw, 30px);
+}
+
+.cta .primaryBtn {
+    background: var(--accent);
+    border-color: var(--accent);
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.adventuresSection {
+    width: 100%;
+    min-height: clamp(600px, 80vh, 800px);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/Rectangle 9.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.adventureCard {
+    background: #FF8347;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.adventureImage {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid var(--accent);
+    padding: 0;
+}
+
+.adventureBody {
+    padding: 1rem;
+    text-align: center;
+    color: #fff;
+}
+
+.adventureTitle {
+    font-size: clamp(1rem, 1.5vw, 1.1rem);
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.testimonialsHeader {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.testimonialsTitle {
+    font-size: clamp(1.6rem, 4.5vw, 2.25rem);
+    font-family: 'Anton', sans-serif;
+    margin-top: 0.25rem;
+}
+
+.testimonialsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.testimonialCard {
+    background: #0f0f0f;
+    border: 2px solid #1f1f1f;
+    border-radius: 2px;
+    padding: 1.25rem;
+    color: #ddd;
+    min-height: 220px;
+}
+
+.testimonialTop {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.avatar {
+    width: clamp(40px, 6vw, 60px);
+    height: clamp(40px, 6vw, 60px);
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    background-size: cover;
+    background-position: center;
+    flex-shrink: 0;
+}
+
+.stars {
+    color: var(--accent);
+    font-size: clamp(0.8rem, 1.2vw, 0.9rem);
+    letter-spacing: 0.08em;
+}
+
+.quote {
+    font-family: 'Asap Condensed', sans-serif;
+    line-height: 1.6;
+    font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.75rem;
+}
+
+.tile {
+    background: #ddd;
+    border-radius: 2px;
+    width: 100%;
+    aspect-ratio: 1;
+    min-height: 140px;
+    box-sizing: border-box;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.infoCard {
+    background: #0f0f0f;
+    height: auto;
+    width: 100%;
+    border: 2px solid #1f1f1f;
+    border-radius: 2px;
+    padding: 1.25rem;
+    color: #ddd;
+}
+
+.infoCard h3 {
+    color: var(--accent);
+    font-size: clamp(24px, 3.5vw, 30px);
+    font-family: 'Anton', sans-serif;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.infoCard p {
+    font-size: clamp(1rem, 1.5vw, 1.05rem);
+    font-family: 'Asap Condensed', sans-serif;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.galleryCta {
+    margin-top: clamp(30px, 5vw, 50px);
+    text-align: center;
+}
+
+.galleryCta .primaryBtn {
+    background: var(--accent);
+    border-color: var(--accent);
+    padding: 0.9rem 2rem;
+}
+
+.contactCta {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 3rem 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.map {
+    border-radius: 2px;
+    min-height: 260px;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    border: 2px solid var(--accent);
+}
+
+.whoImageFrame {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: block;
+}
+
+.whyImageFrame {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+/* Tablet breakpoint */
+@media (max-width: 1024px) {
+    .hero {
+        min-height: clamp(440px, 60vh, 680px);
+    }
+
+    .whoText h2 {
+        font-size: clamp(1.8rem, 4vw, 2.5rem);
+    }
+
+    .whoText p {
+        font-size: clamp(1rem, 1.8vw, 1.3rem);
+    }
+}
+
+/* Smaller tablets */
+@media (max-width: 768px) {
+    .adventures {
+        grid-template-columns: 1fr;
+    }
+
+    .adventureImage {
+        height: 280px;
+    }
+
+    .testimonialsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .tile {
+        min-height: 150px;
+    }
+}
+
+/* Mobile landscape and smaller tablets */
+@media (max-width: 900px) {
+    .section {
+        padding: 2.5rem 1rem;
+    }
+
+    .who {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .infoGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .contentLayer {
+        margin: 0 16px;
+    }
+
+    .heroFish {
+        bottom: -60px;
+    }
+    
+    .heroFishImage {
+        width: 50px;
+    }
+
+    .tile {
+        min-height: 120px;
+    }
+
+    .whoImage {
+        min-height: 300px;
+    }
+}
+
+/* Mobile portrait */
+@media (max-width: 600px) {
+    .content {
+        padding: 1rem;
+    }
+
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+    }
+
+    .primaryBtn,
+    .secondaryBtn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .testimonialsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .tile {
+        min-height: 200px;
+    }
+
+    .testimonialsTitle {
+        text-align: center;
+    }
+
+    .contentLayer {
+        margin: 0 8px;
+    }
+
+    .fishIcon {
+        width: 24px;
+    }
+
+    .heroFish {
+        bottom: -50px;
+    }
+    
+    .heroFishImage {
+        width: 40px;
+    }
+
+    .whoImage {
+        min-height: 250px;
+    }
+
+    .testimonialCard {
+        min-height: auto;
+    }
+
+    .glowOne,
+    .glowTwo,
+    .sectionGlow {
+        width: 300px;
+        height: 300px;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 400px) {
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+    }
+
+    .whoText h2 {
+        font-size: 1.8rem;
+    }
+
+    .whoText p {
+        font-size: 1rem;
+    }
+
+    .adventureTitle {
+        font-size: 0.95rem;
+    }
+
+    .adventureBody {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .section {
+        padding: 2rem 0.5rem;
+    }
+}

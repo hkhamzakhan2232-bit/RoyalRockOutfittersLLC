@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Asap+Condensed:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Hero Section */
+.hero {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.65));
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 1000px;
+  padding: 2rem;
+}
+
+.heroTitle {
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 700;
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.5rem;
+}
+
+.heroSubtitle {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  line-height: 1.7;
+  font-family: 'Asap Condensed', sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Split Section (Image + Text) */
+.splitSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 600px;
+}
+
+.splitText {
+  background: linear-gradient(135deg, #3d2a1f 0%, #2a1810 100%);
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+.splitHeading {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-family: 'Anton', sans-serif;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.02em;
+}
+
+.splitSubtitle {
+  font-size: 1.1rem;
+  font-family: 'Asap Condensed', sans-serif;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #f0f0f0;
+}
+
+.splitDescription {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #e0e0e0;
+  font-family: 'Asap Condensed', sans-serif;
+  margin-bottom: 1.25rem;
+}
+
+.splitImage {
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 900px;
+}
+
+/* Container */
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Why Ice Fishing Section */
+.whySection {
+  padding: 5rem 2rem;
+  background: #0a0a0a;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                    url('../images/why-ice-fishing-bg.jpg');
+  background-size: cover;
+}
+
+.whyContent {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.whyCenterTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-family: 'Anton', sans-serif;
+  margin-bottom: 2rem;
+  letter-spacing: 0.02em;
+}
+
+.whyDescription {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  color: #d9d9d9;
+  font-family: 'Asap Condensed', sans-serif;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.accentText {
+  color: var(--accent);
+}
+
+.whiteText {
+  color: #fff;
+}
+
+/* Gallery Section */
+.gallerySection {
+  padding: 5rem 2rem;
+  background: #000;
+}
+
+.galleryCenterTitle {
+  text-align: center;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-family: 'Anton', sans-serif;
+  margin-bottom: 3rem;
+  letter-spacing: 0.02em;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.galleryTile {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.galleryTile:hover {
+  transform: scale(1.05);
+}
+
+.galleryButton {
+  text-align: center;
+}
+
+.viewGalleryBtn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  font-family: 'Asap Condensed', sans-serif;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.viewGalleryBtn:hover {
+  background: #e67340;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .splitText {
+    padding: 3rem 2.5rem;
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .splitSection {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .splitText {
+    padding: 3rem 2rem;
+    min-height: 400px;
+  }
+
+  .splitImage {
+    min-height: 400px;
+  }
+
+  .whySection {
+    padding: 4rem 1.5rem;
+  }
+
+  .gallerySection {
+    padding: 4rem 1.5rem;
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .whyDescription {
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroTitle {
+    font-size: 2.5rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+  }
+
+  .splitText {
+    padding: 2.5rem 1.5rem;
+    min-height: 350px;
+  }
+
+  .splitHeading {
+    font-size: 2rem;
+  }
+
+  .splitSubtitle {
+    font-size: 1rem;
+  }
+
+  .splitDescription {
+    font-size: 1rem;
+  }
+
+  .splitImage {
+    min-height: 300px;
+  }
+
+  .whySection {
+    padding: 3rem 1rem;
+  }
+
+  .gallerySection {
+    padding: 3rem 1rem;
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .galleryTile {
+    height: 150px;
+  }
+
+  .viewGalleryBtn {
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+  }
+
+  .whyDescription {
+    font-size: 1rem;
+  }
+}

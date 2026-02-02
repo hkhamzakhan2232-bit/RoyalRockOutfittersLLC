@@ -1,0 +1,87 @@
+.section {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 3rem var(--space);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.label {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.5rem;
+}
+
+.panel {
+  background: #0f0f0f;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+}
+
+.input,
+.textarea {
+  border: 1px solid #2a2a2a;
+  background: #141414;
+  color: #eee;
+  border-radius: 2px;
+  padding: 0.6rem 0.75rem;
+}
+
+.textarea {
+  min-height: 120px;
+}
+
+.submit {
+  margin-top: 0.5rem;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+  padding: 0.75rem 1.25rem;
+  border-radius: 2px;
+  font-weight: 700;
+}
+
+.map {
+  background-size: cover;
+  background-position: center;
+  border-radius: 2px;
+  border: 2px solid var(--accent);
+  min-height: 240px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 2rem var(--space);
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+}

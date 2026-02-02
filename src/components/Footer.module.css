@@ -1,0 +1,120 @@
+.footer {
+  background: #0b0b0b;
+  color: #ddd;
+  border-top: 1px solid #1b1b1b;
+}
+
+.inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 2rem var(--space);
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.brandLogo {
+  width: 64px;
+  height: auto;
+}
+
+.brandText {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.colTitle {
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.links {
+  display: grid;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linkItem {
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed #2a2a2a;
+}
+
+.link {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #fff;
+}
+
+.socials {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.socialBtn {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: #1b1b1b;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.contactList {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.contactLabel {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.divider {
+  height: 1px;
+  background: #222;
+  margin-top: 1.5rem;
+}
+
+.copyright {
+  text-align: center;
+  color: #aaa;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .inner {
+    padding: 1.5rem var(--space);
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+
+  .links {
+    gap: 0.35rem;
+  }
+}
